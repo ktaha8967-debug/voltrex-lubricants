@@ -1,0 +1,143 @@
+export interface Product {
+  id: string
+  name: string
+  category: string
+  description: string
+  viscosity?: string
+  specs: string[]
+  color: string
+}
+
+export const products: Product[] = [
+  {
+    id: 'synthx-pro',
+    name: 'Voltrex SynthX Pro',
+    category: 'Fully Synthetic Engine Oil',
+    description: 'Ultimate engine protection with our proprietary Nano Shield Technology. Designed for modern high-performance engines.',
+    viscosity: '0W-20 / 5W-30 / 5W-40',
+    specs: ['API SP', 'ILSAC GF-6A', 'ACEA C3', 'BMW LL-04', 'Mercedes-Benz 229.52'],
+    color: '#D4AF37',
+  },
+  {
+    id: 'semipro',
+    name: 'Voltrex SemiPro',
+    category: 'Semi Synthetic Oil',
+    description: 'Advanced semi-synthetic blend offering superior protection and performance for everyday driving.',
+    viscosity: '5W-30 / 10W-40',
+    specs: ['API SN Plus', 'ACEA A3/B4', 'VW 502.00'],
+    color: '#C9CDD2',
+  },
+  {
+    id: 'classic',
+    name: 'Voltrex Classic',
+    category: 'Mineral Engine Oil',
+    description: 'Reliable mineral oil formulation for older engines. Trusted protection backed by decades of engineering.',
+    viscosity: '10W-30 / 15W-40 / 20W-50',
+    specs: ['API SL', 'ACEA A3/B4'],
+    color: '#8B7355',
+  },
+  {
+    id: 'racex',
+    name: 'Voltrex RaceX',
+    category: 'Racing Oil',
+    description: 'Track-proven formulation engineered for extreme conditions. Maximum performance under racing stress.',
+    viscosity: '5W-30 / 10W-40',
+    specs: ['API SP', 'FIA Certified', 'Mobil 1 Racing Compatible'],
+    color: '#FF4444',
+  },
+  {
+    id: 'dieselmax',
+    name: 'Voltrex DieselMax',
+    category: 'Diesel Engine Oil',
+    description: 'Heavy-duty diesel protection for commercial vehicles. Extended drain intervals with superior soot control.',
+    viscosity: '5W-30 / 10W-40 / 15W-40',
+    specs: ['API CK-4', 'ACEA E9', 'Cummins CES 20092', 'Detroit Diesel 93K218'],
+    color: '#2D2D2D',
+  },
+  {
+    id: 'motopower',
+    name: 'Voltrex MotoPower',
+    category: 'Motorcycle Oil',
+    description: 'Precision-engineered for high-revving motorcycle engines. Seamless clutch performance and gear protection.',
+    viscosity: '5W-40 / 10W-40 / 15W-50',
+    specs: ['API SN', 'JASO MA2', 'ACEA A3'],
+    color: '#1E90FF',
+  },
+  {
+    id: 'hydrauliq',
+    name: 'Voltrex Hydrauliq',
+    category: 'Hydraulic Oil',
+    description: 'High-performance hydraulic fluid for industrial and mobile equipment. Exceptional anti-wear protection.',
+    viscosity: 'ISO VG 22-68',
+    specs: ['DIN 51524 Part 2', 'ISO 11158', 'Denison HF-0'],
+    color: '#4A90D9',
+  },
+  {
+    id: 'geartech',
+    name: 'Voltrex GearTech',
+    category: 'Gear Oil',
+    description: 'Advanced gear protection for transmissions, differentials, and final drives. Extreme pressure performance.',
+    viscosity: '75W-90 / 75W-140 / 80W-90',
+    specs: ['API GL-5', 'MIL-L-2105D', 'SAE J2360'],
+    color: '#6B8E23',
+  },
+  {
+    id: 'transflow',
+    name: 'Voltrex TransFlow',
+    category: 'Transmission Fluid',
+    description: 'Smooth, precise shifting with extended transmission life. Compatible with all major automatic transmissions.',
+    viscosity: 'ATF III / ATF VI',
+    specs: ['Dexron VI', 'Mercon LV', 'Toyota T-IV', 'Honda DW-1'],
+    color: '#FF6347',
+  },
+  {
+    id: 'industrial-pro',
+    name: 'Voltrex Industrial Pro',
+    category: 'Industrial Lubricants',
+    description: 'Comprehensive industrial lubrication solutions for manufacturing, processing, and heavy industry.',
+    viscosity: 'ISO VG 32-680',
+    specs: ['ISO 6743', 'DIN 51506', 'Cincinnati Milacron'],
+    color: '#708090',
+  },
+  {
+    id: 'marine-shield',
+    name: 'Voltrex Marine Shield',
+    category: 'Marine Lubricants',
+    description: 'Marine-grade protection for engines operating in harsh saltwater environments. Corrosion resistant.',
+    viscosity: 'SAE 30 / 40 / 50',
+    specs: ['API CG-4', 'NMMA FC-W', 'Mercury Marine Approved'],
+    color: '#00CED1',
+  },
+  {
+    id: 'greasex',
+    name: 'Voltrex GreaseX',
+    category: 'Grease',
+    description: 'Multi-purpose premium grease for automotive, industrial, and marine applications. Water-resistant.',
+    specs: ['NLGI #2', 'ASTM D217', 'DIN 51825'],
+    color: '#9ACD32',
+  },
+  {
+    id: 'cooltech',
+    name: 'Voltrex CoolTech',
+    category: 'Coolant',
+    description: 'Long-life organic acid technology coolant. Superior heat transfer and freeze protection.',
+    specs: ['ASTM D3306', 'BS 6580', 'VW TL 774-D', 'MB 325.0'],
+    color: '#00FF7F',
+  },
+  {
+    id: 'brakeforce',
+    name: 'Voltrex BrakeForce',
+    category: 'Brake Fluid',
+    description: 'High-performance DOT brake fluid for demanding braking conditions. Excellent moisture resistance.',
+    specs: ['DOT 4+', 'DOT 5.1', 'FMVSS 116', 'ISO 4925'],
+    color: '#FFD700',
+  },
+  {
+    id: 'bluetech',
+    name: 'Voltrex BlueTech',
+    category: 'AdBlue',
+    description: 'Premium quality urea solution for selective catalytic reduction systems. ISO 22241 compliant.',
+    specs: ['ISO 22241', 'DIN 70070', 'API Certified'],
+    color: '#4169E1',
+  },
+]
