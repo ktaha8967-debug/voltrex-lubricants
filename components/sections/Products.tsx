@@ -4,6 +4,7 @@ import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { products } from '@/data/products'
 import { ArrowRight } from 'lucide-react'
+import Link from 'next/link'
 
 export function Products() {
   const sectionRef = useRef<HTMLDivElement>(null)
@@ -47,13 +48,13 @@ export function Products() {
         {/* Products Grid — neumorphic cards */}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '24px' }}>
           {products.slice(0, 9).map((product, index) => (
+            <Link key={product.id} href={`/products/${product.id}`} style={{ textDecoration: 'none' }}>
             <motion.div
-              key={product.id}
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: index * 0.05 }}
               className="neo-card"
-              style={{ padding: '32px', cursor: 'pointer' }}
+              style={{ padding: '32px', cursor: 'pointer', height: '100%' }}
             >
               {/* Product Visual — neumorphic bottle */}
               <div style={{ height: '170px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px', position: 'relative' }}>
@@ -161,6 +162,7 @@ export function Products() {
                 Learn More <ArrowRight size={11} style={{ marginLeft: '6px' }} />
               </div>
             </motion.div>
+            </Link>
           ))}
         </div>
       </div>
