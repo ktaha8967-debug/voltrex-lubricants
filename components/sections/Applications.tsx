@@ -11,7 +11,7 @@ const appImages: Record<string, string> = {
   'heavy-trucks': 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=600&q=85',
   'agriculture': 'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=85',
   'construction': 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=85',
-  'mining': 'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=85',
+  'mining': 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=85',
   'marine': 'https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&q=85',
   'industrial-plants': 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=85',
   'generators': 'https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?w=600&q=85',
@@ -23,7 +23,7 @@ export function Applications() {
   const isInView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
-    <section ref={ref} id="applications" style={{ padding: '140px 0', background: 'var(--bg)' }}>
+    <section ref={ref} id="applications" style={{ padding: '140px 0', background: 'var(--bg)' }} className="section-pad">
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px' }}>
         
         <motion.div
@@ -31,6 +31,7 @@ export function Applications() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
           style={{ textAlign: 'center', marginBottom: '80px' }}
+          className="section-header-mobile"
         >
           <div style={{
             display: 'inline-block',

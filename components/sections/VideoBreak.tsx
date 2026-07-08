@@ -37,6 +37,7 @@ export function VideoBreak({ title, subtitle, imageUrl }: VideoBreakProps) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
+          className="video-break-panel"
           style={{
             padding: '48px 64px',
             borderRadius: '24px',

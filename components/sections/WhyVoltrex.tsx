@@ -9,7 +9,7 @@ export function WhyVoltrex() {
   const isInView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
-    <section ref={ref} style={{ padding: '140px 0', background: 'var(--bg)' }}>
+    <section ref={ref} style={{ padding: '140px 0', background: 'var(--bg)' }} className="section-pad">
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px' }}>
         
         <motion.div
@@ -17,6 +17,7 @@ export function WhyVoltrex() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
           style={{ textAlign: 'center', marginBottom: '80px' }}
+          className="section-header-mobile"
         >
           <div style={{
             display: 'inline-block',

@@ -683,3 +683,64 @@ h1, h2, h3, h4, h5, h6, p, span, a, div, label, li, td, th {
     cursor: auto !important;
   }
 }
+
+/* ============================================
+   MOBILE RESPONSIVE OVERRIDES
+   ============================================ */
+
+@media (max-width: 768px) {
+  /* Section header margins */
+  .section-header-mobile { margin-bottom: 48px !important; }
+
+  /* About split grid — 1 column on mobile */
+  .about-split { grid-template-columns: 1fr !important; gap: 40px !important; }
+
+  /* Contact grid — 1 column on mobile */
+  .contact-grid { grid-template-columns: 1fr !important; gap: 32px !important; }
+
+  /* VideoBreak content panel */
+  .video-break-panel { padding: 32px 24px !important; border-radius: 16px !important; }
+
+  /* Quality hero image */
+  .quality-hero { height: 250px !important; }
+
+  /* Global map card */
+  .global-map-card { padding: 20px !important; }
+
+  /* Hero CTA stack */
+  .hero-cta { flex-direction: column !important; align-items: center !important; }
+
+  /* Hero badge */
+  .hero-badge { margin-bottom: 24px !important; padding: 8px 20px !important; }
+
+  /* Hero scroll indicator */
+  .hero-scroll { bottom: 24px !important; }
+
+  /* Gallery masonry fix */
+  .gallery-grid { grid-template-columns: repeat(2, 1fr) !important; }
+
+  /* 2-col feature grids — stack on very small screens */
+  .features-2col { grid-template-columns: 1fr !important; }
+
+  /* About stats — 2x2 on mobile */
+  .about-stats { grid-template-columns: 1fr 1fr !important; gap: 12px !important; }
+
+  /* About split grid bottom margin */
+  .about-split { margin-bottom: 60px !important; }
+
+  /* Section padding reduction */
+  .section-pad { padding: 80px 0 !important; }
+
+  /* Nav scrolled padding */
+  .nav-scrolled { left: 0 !important; right: 0 !important; }
+}
+
+@media (min-width: 480px) and (max-width: 768px) {
+  /* On tablets/smaller, keep 2-col features */
+  .features-2col { grid-template-columns: 1fr 1fr !important; }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid { grid-template-columns: 1fr !important; }
+  .about-stats { grid-template-columns: 1fr !important; }
+}

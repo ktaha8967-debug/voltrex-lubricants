@@ -8,7 +8,7 @@ export function About() {
   const isInView = useInView(sectionRef, { once: true, margin: '-100px' })
 
   return (
-    <section ref={sectionRef} id="about" style={{ padding: '140px 0', background: 'var(--bg)', position: 'relative' }}>
+    <section ref={sectionRef} id="about" style={{ padding: '140px 0', background: 'var(--bg)', position: 'relative' }} className="section-pad">
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px' }}>
         
         {/* Section Header */}
@@ -17,6 +17,7 @@ export function About() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
           style={{ textAlign: 'center', marginBottom: '80px' }}
+          className="section-header-mobile"
         >
           {/* Glass label badge */}
           <div style={{
@@ -45,7 +46,7 @@ export function About() {
         </motion.div>
 
         {/* Image + Text Split */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(400px, 1fr))', gap: '60px', alignItems: 'center', marginBottom: '120px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(400px, 1fr))', gap: '60px', alignItems: 'center', marginBottom: '120px' }} className="about-split">
           {/* Image — neumorphic frame */}
           <motion.div
             initial={{ opacity: 0, x: -40 }}
@@ -90,7 +91,7 @@ export function About() {
               display: 'grid',
               gridTemplateColumns: '1fr 1fr',
               gap: '16px',
-            }}>
+            }} className="about-stats">
               {[
                 { num: '50+', label: 'Formulations' },
                 { num: '12', label: 'Countries' },

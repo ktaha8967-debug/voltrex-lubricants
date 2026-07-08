@@ -10,7 +10,7 @@ const galleryImages = [
   { url: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600&q=85', title: 'Research Lab' },
   { url: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=85', title: 'Heavy Industry' },
   { url: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=85', title: 'Innovation' },
-  { url: 'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=85', title: 'Industrial Power' },
+  { url: 'https://images.unsplash.com/photo-1513828583688-c52646db42da?w=600&q=85', title: 'Industrial Power' },
   { url: 'https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&q=85', title: 'Marine Systems' },
   { url: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=85', title: 'Logistics' },
 ]
@@ -20,7 +20,7 @@ export function Gallery() {
   const isInView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
-    <section ref={ref} id="gallery" style={{ padding: '140px 0', background: 'var(--bg)' }}>
+    <section ref={ref} id="gallery" style={{ padding: '140px 0', background: 'var(--bg)' }} className="section-pad">
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px' }}>
         
         <motion.div
@@ -28,6 +28,7 @@ export function Gallery() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
           style={{ textAlign: 'center', marginBottom: '60px' }}
+          className="section-header-mobile"
         >
           <div style={{
             display: 'inline-block',
@@ -50,7 +51,7 @@ export function Gallery() {
         </motion.div>
 
         {/* Gallery Grid — neumorphic image cards */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '16px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '16px' }} className="gallery-grid">
           {galleryImages.map((img, i) => (
             <motion.div
               key={i}

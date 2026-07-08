@@ -71,6 +71,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
+          className="hero-badge"
           style={{
             display: 'inline-block',
             marginBottom: '36px',
@@ -115,6 +116,7 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.1 }}
           style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap' }}
+          className="hero-cta"
         >
           <motion.a
             href="#products"
@@ -142,6 +144,7 @@ export function Hero() {
         animate={{ opacity: 1 }}
         transition={{ delay: 2 }}
         style={{ position: 'absolute', bottom: '40px', left: '50%', transform: 'translateX(-50%)', zIndex: 10 }}
+        className="hero-scroll"
       >
         <motion.div
           animate={{ y: [0, 8, 0] }}

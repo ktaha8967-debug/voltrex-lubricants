@@ -10,6 +10,7 @@ import { Applications } from '@/components/sections/Applications'
 import { Quality } from '@/components/sections/Quality'
 import { GlobalPresence } from '@/components/sections/GlobalPresence'
 import { Gallery } from '@/components/sections/Gallery'
+import { Testimonials } from '@/components/sections/Testimonials'
 import { Contact } from '@/components/sections/Contact'
 
 export default function Home() {
@@ -45,6 +46,7 @@ export default function Home() {
       
       <GlobalPresence />
       <Gallery />
+      <Testimonials />
       <Contact />
     </main>
   )

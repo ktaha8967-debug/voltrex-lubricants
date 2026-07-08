@@ -8,7 +8,7 @@ export function Quality() {
   const isInView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
-    <section ref={ref} id="quality" style={{ padding: '140px 0', background: 'var(--bg)' }}>
+    <section ref={ref} id="quality" style={{ padding: '140px 0', background: 'var(--bg)' }} className="section-pad">
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px' }}>
         
         <motion.div
@@ -16,6 +16,7 @@ export function Quality() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
           style={{ textAlign: 'center', marginBottom: '80px' }}
+          className="section-header-mobile"
         >
           <div style={{
             display: 'inline-block',
@@ -42,6 +43,7 @@ export function Quality() {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 0.2 }}
+          className="quality-hero"
           style={{
             borderRadius: '20px',
             overflow: 'hidden',

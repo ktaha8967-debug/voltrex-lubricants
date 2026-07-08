@@ -8,7 +8,7 @@ export function GlobalPresence() {
   const isInView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
-    <section ref={ref} id="global" style={{ padding: '140px 0', background: 'var(--bg)' }}>
+    <section ref={ref} id="global" style={{ padding: '140px 0', background: 'var(--bg)' }} className="section-pad">
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px' }}>
         
         <motion.div
@@ -16,6 +16,7 @@ export function GlobalPresence() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
           style={{ textAlign: 'center', marginBottom: '80px' }}
+          className="section-header-mobile"
         >
           <div style={{
             display: 'inline-block',
@@ -45,11 +46,11 @@ export function GlobalPresence() {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="neo-card-lg"
+          className="neo-card-lg global-map-card"
           style={{ overflow: 'hidden', padding: '40px', marginBottom: '60px' }}
         >
           <img
-            src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5ce?w=1200&q=85"
+            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&q=85"
             alt="Global Presence"
             style={{ width: '100%', height: 'auto', borderRadius: '14px', opacity: 0.85 }}
           />

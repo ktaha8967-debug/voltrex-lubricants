@@ -9,7 +9,7 @@ export function Technology() {
   const isInView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
-    <section ref={ref} id="technology" style={{ padding: '140px 0', background: 'var(--bg)' }}>
+    <section ref={ref} id="technology" style={{ padding: '140px 0', background: 'var(--bg)' }} className="section-pad">
       <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 24px' }}>
         
         <motion.div
@@ -17,6 +17,7 @@ export function Technology() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
           style={{ textAlign: 'center', marginBottom: '80px' }}
+          className="section-header-mobile"
         >
           <div style={{
             display: 'inline-block',
@@ -99,7 +100,7 @@ export function Technology() {
                 WebkitBackdropFilter: 'blur(8px)',
                 boxShadow: 'inset 2px 2px 6px var(--neo-inset-dark), inset -2px -2px 6px var(--neo-inset-light)',
                 border: '1px solid var(--border-subtle)',
-              }}>
+              }} className="features-2col">
                 {tech.features.map((f) => (
                   <div key={f} style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
                     <div style={{ width: '4px', height: '4px', borderRadius: '50%', background: tech.color, flexShrink: 0, boxShadow: `0 0 6px ${tech.color}40` }} />
