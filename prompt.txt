@@ -1,1 +1,2 @@
-https://github.com/ktaha8967-debug/voltrex-lubricants.git
+Minified React error #438; visit https://react.dev/errors/438?args[]=%5Bobject%20Object%5D for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+

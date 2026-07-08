@@ -1,13 +1,13 @@
 'use client'
 
-import { use, useMemo } from 'react'
+import { useMemo } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowLeft, Check, Shield, Zap, Target, Package, Clock, ChevronRight } from 'lucide-react'
 import Link from 'next/link'
 import { products } from '@/data/products'
 
-export default function ProductPage({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = use(params)
+export default function ProductPage({ params }: { params: { id: string } }) {
+  const { id } = params
   const product = useMemo(() => products.find((p) => p.id === id), [id])
 
   if (!product) {
