@@ -39,8 +39,6 @@ export function Applications() {
             padding: '8px 24px',
             borderRadius: '50px',
             background: 'var(--badge-bg)',
-            backdropFilter: 'blur(16px)',
-            WebkitBackdropFilter: 'blur(16px)',
             boxShadow: '4px 4px 10px var(--neo-shadow-dark), -4px -4px 10px var(--neo-shadow-light), inset 0 1px 0 rgba(255,255,255,0.03)',
             border: '1px solid var(--glass-border)',
           }}>
@@ -64,8 +62,7 @@ export function Applications() {
               className="neo-card"
               style={{ overflow: 'hidden', position: 'relative', height: '260px', cursor: 'pointer' }}
             >
-              <img
-                src={appImages[app.id] || 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=85'}
+              <img loading="lazy" src={appImages[app.id] || 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=85'}
                 alt={app.name}
                 style={{ width: '100%', height: '100%', objectFit: 'cover', transition: 'transform 0.5s ease' }}
                 onMouseEnter={(e) => { (e.target as HTMLImageElement).style.transform = 'scale(1.05)' }}

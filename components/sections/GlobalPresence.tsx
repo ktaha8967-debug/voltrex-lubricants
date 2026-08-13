@@ -24,8 +24,6 @@ export function GlobalPresence() {
             padding: '8px 24px',
             borderRadius: '50px',
             background: 'var(--badge-bg)',
-            backdropFilter: 'blur(16px)',
-            WebkitBackdropFilter: 'blur(16px)',
             boxShadow: '4px 4px 10px var(--neo-shadow-dark), -4px -4px 10px var(--neo-shadow-light), inset 0 1px 0 rgba(255,255,255,0.03)',
             border: '1px solid var(--glass-border)',
           }}>
@@ -49,8 +47,7 @@ export function GlobalPresence() {
           className="neo-card-lg global-map-card"
           style={{ overflow: 'hidden', padding: '40px', marginBottom: '60px' }}
         >
-          <img
-            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&q=85"
+          <img loading="lazy" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&q=85"
             alt="Global Presence"
             style={{ width: '100%', height: 'auto', borderRadius: '14px', opacity: 0.85 }}
           />

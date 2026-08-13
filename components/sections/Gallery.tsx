@@ -36,8 +36,6 @@ export function Gallery() {
             padding: '8px 24px',
             borderRadius: '50px',
             background: 'var(--badge-bg)',
-            backdropFilter: 'blur(16px)',
-            WebkitBackdropFilter: 'blur(16px)',
             boxShadow: '4px 4px 10px var(--neo-shadow-dark), -4px -4px 10px var(--neo-shadow-light), inset 0 1px 0 rgba(255,255,255,0.03)',
             border: '1px solid var(--glass-border)',
           }}>
@@ -61,8 +59,7 @@ export function Gallery() {
               className="neo-card-sm"
               style={{ overflow: 'hidden', position: 'relative', aspectRatio: i % 3 === 0 ? '1/1.2' : '4/3', cursor: 'pointer' }}
             >
-              <img
-                src={img.url}
+              <img loading="lazy" src={img.url}
                 alt={img.title}
                 style={{ width: '100%', height: '100%', objectFit: 'cover', transition: 'transform 0.5s ease' }}
                 onMouseEnter={(e) => { (e.target as HTMLImageElement).style.transform = 'scale(1.05)' }}

@@ -28,8 +28,6 @@ export function Products() {
             padding: '8px 24px',
             borderRadius: '50px',
             background: 'var(--badge-bg)',
-            backdropFilter: 'blur(16px)',
-            WebkitBackdropFilter: 'blur(16px)',
             boxShadow: '4px 4px 10px var(--neo-shadow-dark), -4px -4px 10px var(--neo-shadow-light), inset 0 1px 0 rgba(255,255,255,0.03)',
             border: '1px solid var(--glass-border)',
           }}>
@@ -146,8 +144,6 @@ export function Products() {
                     fontSize: '10px',
                     padding: '4px 10px',
                     background: 'var(--glass-inset)',
-                    backdropFilter: 'blur(6px)',
-                    WebkitBackdropFilter: 'blur(6px)',
                     borderRadius: '8px',
                     border: '1px solid var(--border-subtle)',
                     boxShadow: 'inset 2px 2px 4px var(--neo-inset-dark), inset -2px -2px 4px var(--neo-inset-light)',

@@ -24,8 +24,6 @@ export function Quality() {
             padding: '8px 24px',
             borderRadius: '50px',
             background: 'var(--badge-bg)',
-            backdropFilter: 'blur(16px)',
-            WebkitBackdropFilter: 'blur(16px)',
             boxShadow: '4px 4px 10px var(--neo-shadow-dark), -4px -4px 10px var(--neo-shadow-light), inset 0 1px 0 rgba(255,255,255,0.03)',
             border: '1px solid var(--glass-border)',
           }}>
@@ -51,14 +49,11 @@ export function Quality() {
             position: 'relative',
             height: '400px',
             background: 'var(--glass-bg)',
-            backdropFilter: 'blur(16px)',
-            WebkitBackdropFilter: 'blur(16px)',
             boxShadow: '10px 10px 25px var(--neo-shadow-dark), -10px -10px 25px var(--neo-shadow-light), inset 0 1px 0 rgba(255,255,255,0.04)',
             border: '1px solid var(--glass-border)',
           }}
         >
-          <img
-            src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=1200&q=85"
+          <img loading="lazy" src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=1200&q=85"
             alt="Research Laboratory"
             style={{ width: '100%', height: '100%', objectFit: 'cover' }}
           />
@@ -86,7 +81,7 @@ export function Quality() {
               style={{ overflow: 'hidden' }}
             >
               <div style={{ height: '150px', overflow: 'hidden' }}>
-                <img src={item.img} alt={item.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img loading="lazy" src={item.img} alt={item.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               </div>
               <div style={{ padding: '24px' }}>
                 <h4 className="font-heading" style={{ color: 'var(--text-primary)', fontSize: '16px', fontWeight: 700, marginBottom: '8px' }}>{item.title}</h4>
@@ -113,8 +108,6 @@ export function Quality() {
                 fontSize: '12px',
                 padding: '10px 20px',
                 background: 'var(--badge-bg)',
-                backdropFilter: 'blur(12px)',
-                WebkitBackdropFilter: 'blur(12px)',
                 borderRadius: '12px',
                 border: '1px solid var(--glass-border)',
                 fontWeight: 500,

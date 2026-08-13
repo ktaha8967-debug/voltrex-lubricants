@@ -18,8 +18,6 @@ export function Footer() {
                 width: '38px',
                 height: '38px',
                 background: 'var(--glass-bg)',
-                backdropFilter: 'blur(12px)',
-                WebkitBackdropFilter: 'blur(12px)',
                 border: '1px solid var(--glass-border)',
                 borderRadius: '12px',
                 display: 'flex',
@@ -100,8 +98,6 @@ export function Footer() {
         {/* Bottom bar — glass inset */}
         <div style={{
           background: 'var(--glass-inset)',
-          backdropFilter: 'blur(10px)',
-          WebkitBackdropFilter: 'blur(10px)',
           borderRadius: '14px',
           padding: '18px 24px',
           display: 'flex',

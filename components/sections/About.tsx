@@ -26,8 +26,6 @@ export function About() {
             padding: '8px 24px',
             borderRadius: '50px',
             background: 'var(--badge-bg)',
-            backdropFilter: 'blur(16px)',
-            WebkitBackdropFilter: 'blur(16px)',
             boxShadow: '4px 4px 10px var(--neo-shadow-dark), -4px -4px 10px var(--neo-shadow-light), inset 0 1px 0 rgba(255,255,255,0.03)',
             border: '1px solid var(--glass-border)',
           }}>
@@ -58,14 +56,11 @@ export function About() {
               position: 'relative',
               aspectRatio: '4/3',
               background: 'var(--glass-bg)',
-              backdropFilter: 'blur(16px)',
-              WebkitBackdropFilter: 'blur(16px)',
               boxShadow: '10px 10px 25px var(--neo-shadow-dark), -10px -10px 25px var(--neo-shadow-light), inset 0 1px 0 rgba(255,255,255,0.04)',
               border: '1px solid var(--glass-border)',
             }}
           >
-            <img
-              src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=85"
+            <img loading="lazy" src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=85"
               alt="Modern Laboratory"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
             />
@@ -102,8 +97,6 @@ export function About() {
                   padding: '20px',
                   borderRadius: '14px',
                   background: 'var(--glass-inset)',
-                  backdropFilter: 'blur(10px)',
-                  WebkitBackdropFilter: 'blur(10px)',
                   boxShadow: 'inset 3px 3px 8px var(--neo-inset-dark), inset -3px -3px 8px var(--neo-inset-light)',
                   border: '1px solid var(--glass-border)',
                 }}>
@@ -143,7 +136,7 @@ export function About() {
               style={{ overflow: 'hidden' }}
             >
               <div style={{ height: '180px', overflow: 'hidden', position: 'relative' }}>
-                <img src={card.img} alt={card.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img loading="lazy" src={card.img} alt={card.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                 <div style={{ position: 'absolute', inset: 0, background: 'var(--card-gradient)' }} />
               </div>
               <div style={{ padding: '28px' }}>

@@ -3,10 +3,7 @@ import { Manrope, Plus_Jakarta_Sans, Space_Grotesk } from 'next/font/google'
 import './globals.css'
 import { Navbar } from '@/components/layout/Navbar'
 import { Footer } from '@/components/layout/Footer'
-import { SmoothScroll } from '@/components/layout/SmoothScroll'
 import { ThemeProvider } from '@/lib/theme-context'
-import { Loader } from '@/components/layout/Loader'
-import { CustomCursor } from '@/components/layout/CustomCursor'
 
 const manrope = Manrope({
   subsets: ['latin'],
@@ -46,14 +43,9 @@ export default function RootLayout({
     <html lang="en" data-theme="dark" className={`${manrope.variable} ${plusJakarta.variable} ${spaceGrotesk.variable}`}>
       <body className="font-body antialiased">
         <ThemeProvider>
-          <Loader />
-          <CustomCursor />
-          <SmoothScroll>
-            <div className="noise-overlay" />
-            <Navbar />
-            <main>{children}</main>
-            <Footer />
-          </SmoothScroll>
+          <Navbar />
+          <main>{children}</main>
+          <Footer />
         </ThemeProvider>
       </body>
     </html>

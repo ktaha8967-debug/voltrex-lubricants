@@ -1,31 +1,87 @@
-# dependencies
+﻿# Dependency directories
 node_modules/
+jspm_packages/
+web_modules/
 
-# next.js
-.next/
-out/
-
-# production
-build/
-
-# misc
-.DS_Store
+# Environments and Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 *.pem
+*.key
 
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Browser Profiles, Databases and Cache (Firefox/Chrome profiles)
+*profile/
+*profiles/
+cache/
+cache2/
+*.sqlite
+*.sqlite-wal
+*.sqlite-journal
+*.mozlz4
+*.jsonlz4
+*.bin
+*.db
+**/data/
+**/logs/
+*.log
 
-# local env files
-.env*.local
+# Audio and Image assets (which can be very large)
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+outputs/
+temp/
 
-# vercel
-.vercel
+# Large Binary Files & Media (Prevents GitHub RPC errors)
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.apk
+*.exe
+*.msix
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.pdf
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+# Build and Output
+dist/
+build/
+out/
+.next/
+bin/
+obj/
 
-# mimocode
-.mimocode/
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

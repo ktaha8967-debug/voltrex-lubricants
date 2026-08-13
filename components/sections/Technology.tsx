@@ -25,8 +25,6 @@ export function Technology() {
             padding: '8px 24px',
             borderRadius: '50px',
             background: 'var(--badge-bg)',
-            backdropFilter: 'blur(16px)',
-            WebkitBackdropFilter: 'blur(16px)',
             boxShadow: '4px 4px 10px var(--neo-shadow-dark), -4px -4px 10px var(--neo-shadow-light), inset 0 1px 0 rgba(255,255,255,0.03)',
             border: '1px solid var(--glass-border)',
           }}>
@@ -59,8 +57,6 @@ export function Technology() {
                 height: '52px',
                 borderRadius: '14px',
                 background: 'var(--glass-bg)',
-                backdropFilter: 'blur(12px)',
-                WebkitBackdropFilter: 'blur(12px)',
                 border: '1px solid var(--glass-border)',
                 display: 'flex',
                 alignItems: 'center',
@@ -96,8 +92,6 @@ export function Technology() {
                 padding: '14px',
                 borderRadius: '12px',
                 background: 'var(--glass-inset)',
-                backdropFilter: 'blur(8px)',
-                WebkitBackdropFilter: 'blur(8px)',
                 boxShadow: 'inset 2px 2px 6px var(--neo-inset-dark), inset -2px -2px 6px var(--neo-inset-light)',
                 border: '1px solid var(--border-subtle)',
               }} className="features-2col">
